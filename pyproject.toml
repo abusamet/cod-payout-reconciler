@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cod-payout-reconciler"
+version = "0.1.0"
+description = "Reconcile courier COD payout statements against your parcel list: missing, duplicate, overcharged and stale-unpaid parcels, EN/BN reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["cod", "reconciliation", "f-commerce", "bangladesh", "courier", "ecommerce"]
+
+[project.scripts]
+cod-payout-reconciler = "cod_payout_reconciler.cli:main"
+
+[tool.setuptools]
+packages = ["cod_payout_reconciler"]
