@@ -1,0 +1,6 @@
+consignment,courier,status,cod_amount,advance,expected_delivery_charge,expected_cod_fee,expected_return_charge,delivered_on
+DEMO-1001,DemoCourier,delivered,1850,0,120,0,0,2026-12-10
+DEMO-1002,DemoCourier,delivered,2450,200,120,0,0,2026-12-10
+DEMO-1003,DemoCourier,delivered,1320,0,120,0,0,2026-12-11
+DEMO-1004,DemoCourier,returned,990,0,0,0,60,
+DEMO-1005,DemoCourier,delivered,1500,0,120,0,0,2026-12-01

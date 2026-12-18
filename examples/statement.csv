@@ -1,0 +1,5 @@
+consignment,cod_collected,delivery_charge,cod_fee,return_charge,other_charge
+DEMO-1001,1850,120,0,0,0
+DEMO-1002,2250,120,0,0,0
+DEMO-1003,1320,180,0,0,0
+DEMO-1004,0,0,0,60,0
